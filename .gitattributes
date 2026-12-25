@@ -1,0 +1,10 @@
+# game files must never be changed by git
+*.ybn binary
+*.ydr binary
+*.ydd binary
+*.ytd binary
+*.ymap binary
+*.ytyp binary
+*.ymt binary
+*.ymf binary
+*.rel binary
