@@ -4,7 +4,7 @@ lua54 'yes'
 
 this_is_a_map 'yes'
 
-version '1.1.1'
+version '1.0'
 author 'R0ll0_3D'
 description 'StreetPerformance - mechanic shop MLO'
 
