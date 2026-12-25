@@ -1,10 +1,11 @@
+**[Store](https://r3d-store.vercel.app/store)** | **[Discord](https://discord.com/invite/zKsN43KTgk)**
+
 # StreetPerformance
 
 ![Front](images/front.jpg)
 
 Free mechanic shop MLO for FiveM, located on Grove Street.
 
-**[Store](https://r3d-store.vercel.app/store)** | **[Discord](https://discord.com/invite/zKsN43KTgk)**
 
 ## What's inside
 
