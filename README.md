@@ -42,6 +42,16 @@ Use `Config.CarLifts = false` to remove all of them.
 | 4 | `vec4(-96.33, -1794.38, 26.15, 140.0)` |
 | 5 | `vec4(-101.08, -1790.39, 26.15, 140.0)` |
 
+## Street disappears behind the windows?
+
+Another map on your server is replacing `lr_sc1_occl_00.ymap`. Remove the other copy, or turn this on in `config.lua`:
+
+```lua
+Config.OcclusionFix = true
+```
+
+<sub>Causes FPS drops in and near the shop. Off by default, only turn it on if you need it.</sub>
+
 ## Install
 
 1. Download it and make sure the folder is named `R3D_StreetPerformance`

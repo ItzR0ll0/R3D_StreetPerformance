@@ -12,3 +12,8 @@ Config.CarLifts = {
     [4] = true,
     [5] = true,
 }
+
+-- Turn this on only if the street disappears behind the windows. That happens when another map on the server
+-- replaces the same game file (lr_sc1_occl_00.ymap).
+-- Warning: it causes FPS drops in and near the shop.
+Config.OcclusionFix = false

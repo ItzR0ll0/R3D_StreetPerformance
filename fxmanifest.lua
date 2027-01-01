@@ -4,13 +4,14 @@ lua54 'yes'
 
 this_is_a_map 'yes'
 
-version '1.0'
+version '1.0.1'
 author 'R0ll0_3D'
 description 'StreetPerformance - mechanic shop MLO'
 
 client_scripts {
     'config.lua',
     'client.lua',      -- shows or hides the car lifts
+    'occlusion_fix.lua',      -- off by default, see config.lua
 }
 
 files {
